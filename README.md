@@ -365,7 +365,7 @@ jupyter notebook flight_delay_prediction.ipynb
 ## 🏗️ Architecture Decisions
 
 <details>
-<summary><b>Why Random Forest + Gradient Boosting? (not XGBoost or Neural Networks)</b></summary>
+<summary><b>Why Random Forest + Gradient Boosting?(not XGBoost or Neural Networks)</b></summary>
 <br/>
 
 Both are ensemble tree methods that:
