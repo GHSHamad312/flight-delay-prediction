@@ -1,0 +1,42 @@
+# ── Large Data Files ─────────────────────────────────────────────────────────
+# The raw BTS CSV is ~232 MB — tracked via Git LFS or downloaded separately
+*.csv
+
+# ── Weather Cache (auto-regenerated on first run) ────────────────────────────
+weather_cache.json
+
+# ── Temporary scratch files ──────────────────────────────────────────────────
+notebook_structure.txt
+notebook_outputs.txt
+notebook_details.txt
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter Notebook ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS / Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
